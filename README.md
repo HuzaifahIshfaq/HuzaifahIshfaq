@@ -12,13 +12,13 @@
 
 ## 💡 About Me
 
-I'm a software engineer by training, now doing my **M.Sc. in Cyber Security** at **BTU Cottbus-Senftenberg** 🇩🇪. I work on **cryptography**, **network security** and **embedded systems**.
+I'm a software engineer by training, now doing my **M.Sc. in Cyber Security** at **BTU Cottbus-Senftenberg**. I work on **cryptography**, **network security** and **embedded systems**.
 
 - 🎓 B.Sc. Software Engineering, **COMSATS University Islamabad**
+- 🧪 Worked as a **QA Engineer** for 2 months
 - 🔓 Recovered AES, substitution and XOR keys from ciphertext in **Python**
 - 📡 Building wireless clock synchronization in **C** on a microcontroller
 - 📱 Built a real-time chat client in **Flutter** with voice messages and read receipts
-- 🔭 Next: small **security review tools** for C and firmware
 
 ## 🧰 Tech Stack
 
@@ -26,7 +26,7 @@ I'm a software engineer by training, now doing my **M.Sc. in Cyber Security** at
   <img src="assets/stack.svg" width="100%" alt="Python, C, Bash, Dart, Flutter, Socket.IO, Linux, Git" />
 </p>
 
-| Area | What I work with |
+| Area | What I've studied and used |
 |---|---|
 | 🔐 **Cryptography** | AES-CBC, RSA, ElGamal, Diffie-Hellman, one-time pads, finite fields |
 | 🌐 **Network security** | Onion routing, mix networks, anonymity metrics, sensor network security |
@@ -98,13 +98,11 @@ A mobile chat client that talks to a Socket.IO server in real time.
 
 </details>
 
-## 🔭 Building Next
+## 💼 Experience
 
-| | Project | What it will do |
-|:-:|---|---|
-| 🧪 | **Crypto misuse checker** | Find common cryptography mistakes in C code |
-| ⏱️ | **Secure time sync** | Review time synchronization for spoofing and replay |
-| 🛡️ | **Firmware reviewer** | Look for security weaknesses in firmware, for defenders |
+| Role | Duration |
+|---|---|
+| 🧪 **QA Engineer** | 2 months |
 
 ## 🎓 Education
 
@@ -112,26 +110,6 @@ A mobile chat client that talks to a Socket.IO server in real time.
 |---|---|
 | 🔐 **M.Sc. Cyber Security** (current) | Brandenburg University of Technology Cottbus-Senftenberg, Germany |
 | 💻 **B.Sc. Software Engineering** | COMSATS University Islamabad, Pakistan |
-
-## 📊 GitHub Activity
-
-<!-- Drawn every night by .github/workflows/profile-images.yml -->
-<p align="center">
-  <img width="95%" src="https://raw.githubusercontent.com/HuzaifahIshfaq/HuzaifahIshfaq/output/cards/0-profile-details.svg" alt="Contribution graph" />
-</p>
-
-<p align="center">
-  <img height="165" src="https://raw.githubusercontent.com/HuzaifahIshfaq/HuzaifahIshfaq/output/cards/1-repos-per-language.svg" alt="Repos per language" />
-  <img height="165" src="https://raw.githubusercontent.com/HuzaifahIshfaq/HuzaifahIshfaq/output/cards/2-most-commit-language.svg" alt="Most used languages by commit" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HuzaifahIshfaq/HuzaifahIshfaq/output/pacman-contribution-graph-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HuzaifahIshfaq/HuzaifahIshfaq/output/pacman-contribution-graph.svg" />
-    <img alt="Pac-Man eating my contribution graph" src="https://raw.githubusercontent.com/HuzaifahIshfaq/HuzaifahIshfaq/output/pacman-contribution-graph-dark.svg" />
-  </picture>
-</p>
 
 <p align="center">
   <b>💬 Want to talk security or embedded systems? <a href="https://www.linkedin.com/in/huzaifah-ishfaq-qa-engineer/">Message me on LinkedIn.</a></b>
