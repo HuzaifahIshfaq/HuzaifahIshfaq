@@ -7,9 +7,6 @@
   <a href="mailto:huzaifahishfaq@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-<p align="center">
-  🔑 The header starts as <code>MVBIRJIM RCMJIQ</code>: my name, encrypted with the substitution key I recovered in <a href="https://github.com/HuzaifahIshfaq/cryptanalysis-suite">cryptanalysis-suite</a>.
-</p>
 
 ## 💡 About Me
 
